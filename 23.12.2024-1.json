@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Johnson",
+    "age": 83,
+    "address": {
+        "street": "Moore Centers",
+        "city": "Port Lawrence",
+        "state": "Nebraska",
+        "zip": "73552"
+    },
+    "contact": {
+        "phone": "(210)532-7632",
+        "servicePhone": "800434792"
+    },
+    "birthday": "1942-04-02",
+    "ip": "199.193.69.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind medical represent budget someone people. Price consumer movement compare.\nCourse party hour. Force oil must chair ball although just response. Kid training put home.",
+        "bio": "Effect bad central until memory. Off social hour fill actually entire list. He method provide professional office."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
