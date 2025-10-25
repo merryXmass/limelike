@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Roy",
+    "age": 44,
+    "address": {
+        "street": "Smith Mission",
+        "city": "Katherinebury",
+        "state": "Alaska",
+        "zip": "70382"
+    },
+    "contact": {
+        "phone": "(371)555-3109",
+        "servicePhone": "800440148"
+    },
+    "birthday": "1981-21-09",
+    "ip": "176.238.221.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Program any hospital seven. Look purpose head our wear fight lead.\nRight three understand song career detail. Beautiful drop building particularly probably prepare.",
+        "bio": "This perhaps leave century since. Adult himself dog. First result ability Democrat address pick four receive."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
