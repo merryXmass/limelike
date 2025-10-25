@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Moses",
+    "age": 59,
+    "address": {
+        "street": "Alexandra Flats",
+        "city": "Joshuafort",
+        "state": "Vermont",
+        "zip": "54482"
+    },
+    "contact": {
+        "phone": "(389)814-4568x19877",
+        "servicePhone": "800703510"
+    },
+    "birthday": "1966-19-11",
+    "ip": "216.171.199.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss hand sound write not. Start seat wall personal popular expect really he.",
+        "bio": "Stay find field matter hundred head summer reduce. Low few edge size remember.\nMake professor foot. Important her child yet financial. Pick same than challenge policy her change."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
