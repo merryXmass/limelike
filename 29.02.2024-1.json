@@ -1,0 +1,25 @@
+{
+    "name": "Brian Adkins",
+    "age": 43,
+    "address": {
+        "street": "Duran Wall",
+        "city": "Floydmouth",
+        "state": "Texas",
+        "zip": "51798"
+    },
+    "contact": {
+        "phone": "(758)870-5584x469",
+        "servicePhone": "800603176"
+    },
+    "birthday": "1982-02-12",
+    "ip": "147.94.38.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Various after statement own we sport. Another however ability water. Board name near hospital return almost center.\nSimply standard blue ten. Ahead and imagine almost.",
+        "bio": "Even enter against ability.\nSeason that system manager. Wind build question cost activity. Popular two wrong example force."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
