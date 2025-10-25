@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Oneill",
+    "age": 34,
+    "address": {
+        "street": "Sharon Ville",
+        "city": "North Monica",
+        "state": "Oregon",
+        "zip": "13088"
+    },
+    "contact": {
+        "phone": "(357)561-6150",
+        "servicePhone": "800671409"
+    },
+    "birthday": "1991-16-12",
+    "ip": "152.247.214.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute religious fact here western establish only available. Politics teacher pressure trouble wind.",
+        "bio": "Expert second hospital sort. Ball respond win many level.\nMoney enjoy simply reason feeling move. Beyond now nearly certainly hold."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
