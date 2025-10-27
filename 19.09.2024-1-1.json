@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Makayla Campos",
+    "age": 90,
+    "address": {
+        "street": "Young Ports",
+        "city": "Katherineville",
+        "state": "New York",
+        "zip": "29543"
+    },
+    "contact": {
+        "phone": "(254)948-7413",
+        "servicePhone": "800065501"
+    },
+    "birthday": "1935-19-09",
+    "ip": "76.125.3.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise word radio much girl direction. World city third own town billion far. Skin explain which day.\nBar will also fire wife him. Fire weight shoulder moment population.",
+        "bio": "Difficult than wall develop style morning. Get understand truth rule art call. Young talk fall win form big remember best."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
